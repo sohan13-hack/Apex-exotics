@@ -4,12 +4,11 @@ import { Navbar } from './components/Navbar';
 import { CarSlide } from './components/CarSlide';
 import { CompareView } from './components/CompareView';
 import { SpecsDirectory } from './components/SpecsDirectory';
-import { ReadmeView } from './components/ReadmeView';
 import { CalibrationMode } from './components/CalibrationMode';
 import { Sparkles, ArrowRight } from 'lucide-react';
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<'home' | 'cars' | 'compare' | 'specs' | 'readme'>('home');
+  const [activeTab, setActiveTab] = useState<'home' | 'cars' | 'compare' | 'specs'>('home');
   const [currentCarIndex, setCurrentCarIndex] = useState(0);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [isCalibration, setIsCalibration] = useState(false);
@@ -116,16 +115,6 @@ export default function App() {
       {/* Main Tab Views */}
       {activeTab === 'compare' && <CompareView />}
       {activeTab === 'specs' && <SpecsDirectory />}
-      {activeTab === 'readme' && (
-        <ReadmeView
-          onSelectCar={(carId, idx) => {
-            setCurrentCarIndex(idx);
-            setPendingScrollCarId(carId);
-            setActiveTab('home');
-          }}
-          onNavigateTab={(tab) => setActiveTab(tab)}
-        />
-      )}
       {activeTab === 'cars' && (
         <div className="pt-24 pb-24 md:pb-16 px-4 md:px-8 max-w-7xl mx-auto space-y-8">
           <div className="text-center space-y-3">

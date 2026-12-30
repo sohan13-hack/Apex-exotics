@@ -31,7 +31,6 @@ An interactive hypercar showcase featuring 11 flagship supercars and hypercars w
 - **Compare & Specs Archives**: Side-by-side comparison selector across all 11 hypercars and a searchable specifications directory with heritage notes and credits.
 - **Exhaust Audio Synthesizer**: Web Audio engine profile tailored to V6, V8, V12, W16, and Flat-6 powertrains with one-click revving.
 - **Coordinate Calibration Mode (`?calibrate=1`)**: Interactive editor for repositioning 2D hotspot coordinates and 3D world-space anchors, complete with JSON export.
-- **In-App Readme Page**: Accessible directly from the main navigation bar with documentation, controls, attributions, and the live deployment link.
 
 ---
 

@@ -1,9 +1,9 @@
-import { Home, Car, Scale, BookOpen, FileText, ChevronUp, Sparkles } from 'lucide-react';
+import { Home, Car, Scale, BookOpen, ChevronUp, Sparkles } from 'lucide-react';
 import { SoundEngine } from './SoundEngine';
 
 interface NavbarProps {
-  activeTab: 'home' | 'cars' | 'compare' | 'specs' | 'readme';
-  setActiveTab: (tab: 'home' | 'cars' | 'compare' | 'specs' | 'readme') => void;
+  activeTab: 'home' | 'cars' | 'compare' | 'specs';
+  setActiveTab: (tab: 'home' | 'cars' | 'compare' | 'specs') => void;
   currentCarName: string;
   soundProfile: {
     baseFreq: number;
@@ -92,19 +92,6 @@ export function Navbar({ activeTab, setActiveTab, currentCarName, soundProfile, 
             <span>Specs</span>
           </button>
 
-          <button
-            type="button"
-            onClick={() => setActiveTab('readme')}
-            className={`flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs font-semibold tracking-wide transition-all whitespace-nowrap shrink-0 ${
-              activeTab === 'readme'
-                ? 'bg-red-600 text-white shadow-lg shadow-red-600/40 border border-red-500/50'
-                : 'text-neutral-300 hover:text-white hover:bg-neutral-900/80'
-            }`}
-          >
-            <FileText className="w-3.5 h-3.5" />
-            <span>Readme</span>
-          </button>
-
           {/* Mini Tachometer Scroll Progress Indicator */}
           <div className="flex items-center gap-2 pl-3 ml-2 border-l border-neutral-800">
             <div className="relative w-8 h-8 flex items-center justify-center bg-neutral-900 rounded-full border border-neutral-800 overflow-hidden" title={`Scroll Progress: ${Math.round(scrollProgress)}%`}>
@@ -173,14 +160,6 @@ export function Navbar({ activeTab, setActiveTab, currentCarName, soundProfile, 
           >
             <BookOpen className="w-5 h-5" />
             <span className="text-[10px]">Specs</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('readme')}
-            className={`flex flex-col items-center gap-1 ${activeTab === 'readme' ? 'text-red-500 font-bold' : 'text-neutral-400 font-medium'}`}
-          >
-            <FileText className="w-5 h-5" />
-            <span className="text-[10px]">Readme</span>
           </button>
         </div>
       </div>
