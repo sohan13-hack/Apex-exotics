@@ -1,0 +1,6 @@
+{
+  "name": "APEX EXOTICS // Cinematic Supercar Experience",
+  "description": "Professional cinematic supercar showcase featuring 11 iconic hypercars with interactive hotspots, 3D/photo views, compare mode, and custom audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
